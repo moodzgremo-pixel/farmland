@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> contact us</title>
+        <style>
+            body{
+                font-family: 'Inter',sans-serif;
+                color: #374151;
+                background-color: #f7fdee;
+                margin: 0;
+                padding: 0;
+
+
+            }
+            .app-container{
+                min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: 2rem 1rem;
+
+            }
+            .section-card{
+                width: 100%;
+                max-width: 48rem;
+                margin-bottom: 3rem;
+                background-color: white;
+                padding: 1.5rem;
+                border-radius: 1rem;
+                box-shadow: 0 10px 15px-3px rgba(0,0,0,0.1),04px 6px-2pxrgba(0,0,0,0.05);
+                border: 1px solid #e5e7eb;
+
+            }
+            .page-title{
+                font-size: 2.25rem;
+                font-weight: 800;
+                color: #4c625c;
+                margin-bottom: 0.5rem;
+                text-align: center;
+
+            }
+            .page-subtitle{
+                font-size: 1.125rem;
+                color: #2f3f3a;
+                font-weight: 500;
+                margin-bottom: 2rem;
+                text-align: center;
+
+            }
+            .form-group{
+                margin-bottom: 1rem;
+            }
+            .form-group label{
+                display: block;
+                font-weight: 600;
+                margin-bottom: 0.5rem;
+                color: #192722;
+                font-size: 0.875rem;
+            }
+            .font-group input,.form-group
+            textarea{
+                width: 100%;
+                padding: 0.75rem;
+                border: 1px solid #d1d5db;
+                border-radius: 0.5rem;
+                box-sizing: border-box;
+                
+            }
+            .form-group input:focus,.form-group 
+            textarea:focus{
+                border-color: #407564;
+                outline: none;
+                box-shadow: 0002px rgba(5,150,105,0.2);
+            }
+            .submit-button{
+                display: block;
+                width: 100%;
+                padding: 0.75rem;
+                margin-top: 1.5rem;
+                background-color: #367863;
+                color: white;
+                font-weight: 700;
+                border: none;
+                border-radius: 0.5rem;
+                cursor: pointer;
+                transition: background-color 0.2s,transform 0.1s;
+            }
+            .submit-button:hover{
+                background-color: #4d766b;
+
+            }
+            .submit-button:active{
+                transform: translatey(1px);
+            }
+            .contact-info{
+                padding-top: 2rem;
+                margin-top: 2rem;
+                border-top: 1px solid #bbc2d1;
+                text-align: center;
+
+            }
+            .contact-info h3{
+                font-size: 1.25rem;
+                font-weight: 700;
+                color: #22483d;
+                margin-bottom: 1rem;
+
+            }
+            .contact-detail{
+                margin-bottom: 0.5rem;
+                line-height: 1.5;
+            }
+            .contact-detail a{
+                color: #16503e;
+                text-decoration: none;
+            }
+            .section-card{
+                padding: 3rem;
+
+            }
+            .page-title{
+                font-size: 3rem;
+            }
+        
+        </style>
+    </head>
+    <bodyclass="antialiased">
+        <div id="app" class="app-container">
+            <section class="w-full max-w-4xl">
+                <div class="section-card">
+                    <h1 class="page-title">Contact US</h1>
+                    <p class="page-subtitle">We'd love to hear your questions,feedback,or wholesale inquiries!</p>
+                    <form action="#" method="POST"onsubmit="alert('Message sent!(Note:This is a placeholder  and doesnot actually send data.)');return false;">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required placeholder=" kiasl coledz">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email"id="email" name="email"required placeholder="kisasi peterm">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject"
+                            placeholder="Question about our farm">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="I'm interested in purchasing..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            send Message
+                            </button>
+                    </form>
+                                       </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </body>
+</html>
+
+                    
+    
+        
+            
+
+
+                           
+            

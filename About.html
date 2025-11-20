@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>About VEGETABLES </title>
+        <Style>
+            /*General Styling*/ 
+            body{
+                font-family:'Inter',sans-serif;
+                color: #374151;/*text-gray-800*/
+                background-color: #f7fdee;/*Very lightgreen/off-white*/ 
+                margin: 0;
+                padding: 0; 
+            }
+            /*Main Layout Container*/
+            .app-container{min-height: 100vh;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                padding: 2rem 1rem;
+
+            }
+            .section-card{
+                width: 100%;
+                max-width: 48rem;/*Equivalent to max-w-4xl*/ 
+                margin-bottom: 3rem;
+                background-color: white;
+                padding: 1.5rem;
+                border-radius: 1rem;
+                box-shadow: 0 10px 15px-3px rgba(0,0,0,0.1),04px 6px-2px rgba(0,0,0,0.5);
+                border: 1px solid #e5e7eb;
+            }
+            header.section-card{
+                border-color: #a7f3d0;
+
+            }
+            .hero-title{
+                font-size: 2.25rem;
+                font-weight: 800;
+                color: #1e2f2a;
+                margin-bottom: 1rem;
+                letter-spacing: -0.025em;
+
+            }
+            .hero-subtitle{
+                font-size: 1.125rem;
+                color:#059669;
+                font-weight: 500;
+            }
+            .content-title{
+                font-size: 1.875rem;
+                font-weight: 700;
+                color: #047857;
+                margin-bottom: 1.5rem;
+                border-bottom: 2px solid #6ee7b7;
+                padding-bottom: 0.5rem;
+
+            }
+            .content-text{
+                color: 4b5563;
+                line-height: 1.6;
+            }
+            content-paragraph{
+                margin-bottom: 1.5rem;
+
+            }
+            .highlight-box{
+                font-weight: 600;
+                color: #047857;
+                background-color: #ecfdf5;
+                padding: 0.75rem;
+                border-radius: 0.5rem;
+                border-left: 4px solid #10b981;
+                margin-bottom: 1.5rem;
+
+
+            }
+            .feature-grid{
+                display: grid;
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+                margin-top: 2rem;
+
+
+            }
+            .feature-item{
+                text-align: center;
+                padding: 1rem;
+                background-color: #ecfdf5;
+                border-radius: 0.75rem;
+                box-shadow: 01px 3px 0 rgba(0,0,0,0.1), 01px 2px 0 rgba(0,0,0,0.06);
+            }
+            .feature-icon{
+                font-size: 2.5rem;
+                margin-bottom: 0.5rem;
+                display: block;
+            }
+            .feature-title{
+                font-weight: 700;
+                font-size: 1.25rem;
+                color: #047857;
+            }
+            .feature-description{
+                font-size: 0.87rem;
+                color: #4b5563;
+
+            }
+            footer{
+                width: 100%;
+                max-width: 48rem;
+                margin-top: 2rem;
+            }
+            footer-text{
+                text-align: center;
+                padding: 1.5rem;
+                color: #6b7280;
+                font-size: 0.875rem;
+            }
+            footer-link{
+                color: #059669;
+                font-weight: 600;
+                text-decoration: none;
+                transition: color 200ms ease-in-out;
+            }
+            .footer-link:hover{
+                color:#065f46;
+            }
+            .section-card{
+                padding: 3rem;
+            }
+            .hero-title{
+                font-size: 3rem;
+            }
+                .hero-subtitle{
+                    font-size: 1.25rem;
+                }
+            
+            .feature-grid{
+                grid-template-columns:repeat(3,1fr);
+            }
+        
+        </style>
+        <head>
+
+    </head>
+    <body class="antialiased">
+        <div id="app" class="app-container">
+            <header class="w-full max-w-4xlmb-12">
+                <div class="section-card"style="border-color:#a7f3d0;padding:3rem;">
+                    <h1 class="hero-title">
+                        THE FARM HUB
+                    </h1>
+                    <p class="hero-subtitle">
+                        Honest farm and truly fresh produce,straight from our field to your plate.</p>
+                </div>
+            </header>
+            <setion class="w-full max-w-4xlmb-12">
+                <div class="section-card">
+                    <h2 class="content-title">
+                        Animals and domestic birds</h2>
+                        <div class="section-card">
+                            <h2 class="content-title">
+                                Vegetables and fruits</h2>
+                                <div class="space-y-6">
+                                    <p class="content-paragraph content-text">
+                                        we are a small,family-run farm established by sema jam in 2018. our focus is simple:grow the most nutritious and flavouful vegetables possible.We believe in transparency and honest work,ensuring that every bite you take is full of natural goodness.
+                                    </p>
+                                    <p class="highlight-box">
+                                        We use sustainable farming techniques that build healthy soil and protect environment,meaning no harmful chemicals-just pure,natural growth.
+                                    </p>
+                                    <p class="content-text">
+                                        From the seed to the harvest,we carefully tend to our crops.When they reach their peak,we hand-pick them quickly so they arrive on your table at their freshest,tasting exactly as nature intended.
+                                    </p>
+                                </div>
+                                <div class="feature-grid">
+                                    <div class="feature-item">
+                                        <span class="feature-icon">🏠
+                                        </span>
+                                        <h3 class="feature-title">Earth-Friendly</h3>
+                                        <p class="feature-description">No chemicals,just healthy,regenerative soil.</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <span class="feature-icon">🧑‍🌾</span>
+                                        <h3 class="feature-title">Family Grown</h3>
+                                        <p class="feature-description">Dedicated care from our family to yours since 2018.</p>
+                                    </div>
+                                    <div class="feature-item">
+                                        <span class="feature-icon">🌞</span>
+                                        <h3class="feature-title">Peak Flavor</h3>
+                                        <p class="feature-description">Hand-picked only when perfectly ripe for the best taste.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                        <footer class="w-full max-w-4xl mt-8">
+                            <div class="footer-text">
+                                Want to know more about how we grow things?Reach out to us on our<a href="#" class="footer-link">Contact Page</a>
+                            </div>
+                        </footer>
+                    </body>
+                    </html>
+
